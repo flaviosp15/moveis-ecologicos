@@ -6,4 +6,4 @@ function changeBanner() {
 	document.querySelector("h2#mensagem").textContent = banners[currentBanner];
 };
 
-setInterval(changeBanner, 2000);
+setInterval(changeBanner, 1000);
